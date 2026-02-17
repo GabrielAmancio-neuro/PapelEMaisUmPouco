@@ -1,0 +1,47 @@
+{
+  "siteName": "Papel e Mais um Pouco",
+  "hero": {
+    "title": "Kits de festa personalizados — do jeitinho que você sonha",
+    "subtitle": "Detalhes que viram memórias. Criamos kits, agendas, topos de bolo e adesivos com carinho e acabamento impecável.",
+    "bullets": [
+      { "item": "Personalização por tema e cores" },
+      { "item": "Pacotes prontos e sob medida" },
+      { "item": "Entrega combinada" },
+      { "item": "Qualidade fotográfica de impressão" }
+    ],
+    "image": "https://images.unsplash.com/photo-1526498460520-4c246339dccb?q=80&w=1600&auto=format&fit=crop",
+    "secondaryCtaLabel": "Ver kits disponíveis"
+  },
+  "kits": [
+    { "title": "Kit Tema Ursinhos", "image": "https://images.unsplash.com/photo-1534325324781-8b5fb6e7f0f4?q=80&w=1600&auto=format&fit=crop", "badge": "Mais pedido" },
+    { "title": "Kit Jardim Encantado", "image": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?q=80&w=1600&auto=format&fit=crop", "badge": "Personalizável" },
+    { "title": "Kit Arco-Íris Pastel", "image": "https://images.unsplash.com/photo-1520975682031-a0f4d3f1daa6?q=80&w=1600&auto=format&fit=crop", "badge": "Pronto entrega" },
+    { "title": "Kit Safari", "image": "https://images.unsplash.com/photo-1560343090-f0409e92791a?q=80&w=1600&auto=format&fit=crop", "badge": "Sob medida" }
+  ],
+  "highlights": [
+    { "title": "Agendas personalizadas", "image": "https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?q=80&w=1600&auto=format&fit=crop", "badge": "Novidades" },
+    { "title": "Topos de bolo", "image": "https://images.unsplash.com/photo-1549576460-2a6a3b6f2c36?q=80&w=1600&auto=format&fit=crop", "badge": "Feitos à mão" },
+    { "title": "Adesivos e tags", "image": "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1600&auto=format&fit=crop", "badge": "Personalizáveis" }
+  ],
+  "testimonials": [
+    { "name": "Marina", "text": "Os kits ficaram perfeitos! Atendimento atencioso e entrega caprichada." },
+    { "name": "Paula", "text": "Amei cada detalhe. As fotos não fazem jus ao acabamento!" },
+    { "name": "Carla", "text": "Personalização do jeitinho que pedi. Recomendo demais!" }
+  ],
+  "instagramImages": [
+    { "image": "https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?q=80&w=800&auto=format&fit=crop" },
+    { "image": "https://images.unsplash.com/photo-1485538536222-ffc9f0e3f49a?q=80&w=800&auto=format&fit=crop" },
+    { "image": "https://images.unsplash.com/photo-1516542076529-1ea3854896e1?q=80&w=800&auto=format&fit=crop" },
+    { "image": "https://images.unsplash.com/photo-1487015307662-6ce6210680f1?q=80&w=800&auto=format&fit=crop" },
+    { "image": "https://images.unsplash.com/photo-1514986888952-8cd320577b68?q=80&w=800&auto=format&fit=crop" },
+    { "image": "https://images.unsplash.com/photo-1483721310020-03333e577078?q=80&w=800&auto=format&fit=crop" }
+  ],
+  "faq": [
+    { "q": "Qual o prazo?", "a": "Depende do volume e personalização. Em média, 5–10 dias úteis." },
+    { "q": "Fazem sob medida?", "a": "Sim! Ajustamos tema, cores, nomes e itens conforme seu pedido." },
+    { "q": "Como recebo?", "a": "Combinamos a entrega conforme sua região. Consulte no WhatsApp." }
+  ],
+  "footer": {
+    "description": "Kits de festa personalizados, agendas, topos de bolo e adesivos — feitos com carinho para transformar momentos em memórias."
+  }
+}

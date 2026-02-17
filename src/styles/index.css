@@ -1,0 +1,222 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Paleta 1: Kraft Suave (padrão) */
+:root, .theme-kraft-soft {
+  --bg: #FFFBF5;
+  --surface: #F8F1E7;
+  --kraft: #D9C7A3;
+  --primary: #D98686; /* rosa queimado suave */
+  --primary-600: #C37070;
+  --accent: #C9A86A; /* dourado suave */
+  --text: #3D3A37;
+  --muted: #8C857C;
+
+  /* Alphas */
+  --primary-20: color-mix(in srgb, var(--primary) 20%, transparent);
+  --accent-20: color-mix(in srgb, var(--accent) 20%, transparent);
+  --bg-80: color-mix(in srgb, var(--bg) 80%, transparent);
+  --surface-60: color-mix(in srgb, var(--surface) 60%, transparent);
+  --kraft-30: color-mix(in srgb, var(--kraft) 30%, transparent);
+  --kraft-40: color-mix(in srgb, var(--kraft) 40%, transparent);
+  --kraft-50: color-mix(in srgb, var(--kraft) 50%, transparent);
+  --kraft-60: color-mix(in srgb, var(--kraft) 60%, transparent);
+  --kraft-70: color-mix(in srgb, var(--kraft) 70%, transparent);
+  --text-70: color-mix(in srgb, var(--text) 70%, transparent);
+  --text-80: color-mix(in srgb, var(--text) 80%, transparent);
+  --text-90: color-mix(in srgb, var(--text) 90%, transparent);
+}
+
+/* Paleta 2: Kraft Intensa */
+.theme-kraft-rich {
+  --bg: #FAF4EA;
+  --surface: #EFE2CF;
+  --kraft: #C9B189;
+  --primary: #C46565; /* rosa queimado mais intenso */
+  --primary-600: #AA5555;
+  --accent: #B18E54; /* dourado mais quente */
+  --text: #2F2B28;
+  --muted: #766E65;
+
+  /* Alphas */
+  --primary-20: color-mix(in srgb, var(--primary) 20%, transparent);
+  --accent-20: color-mix(in srgb, var(--accent) 20%, transparent);
+  --bg-80: color-mix(in srgb, var(--bg) 80%, transparent);
+  --surface-60: color-mix(in srgb, var(--surface) 60%, transparent);
+  --kraft-30: color-mix(in srgb, var(--kraft) 30%, transparent);
+  --kraft-40: color-mix(in srgb, var(--kraft) 40%, transparent);
+  --kraft-50: color-mix(in srgb, var(--kraft) 50%, transparent);
+  --kraft-60: color-mix(in srgb, var(--kraft) 60%, transparent);
+  --kraft-70: color-mix(in srgb, var(--kraft) 70%, transparent);
+  --text-70: color-mix(in srgb, var(--text) 70%, transparent);
+  --text-80: color-mix(in srgb, var(--text) 80%, transparent);
+  --text-90: color-mix(in srgb, var(--text) 90%, transparent);
+}
+
+/* Paleta 3: Pastel Pop (viva, infantil, mantendo minimalismo) */
+.theme-pastel-pop {
+  /* Inspirada no logo: coral, azul royal, amarelo suave e toque menta */
+  --bg: #FFF8FB;        /* base clara */
+  --surface: #FFEFF5;   /* superfície rosada leve */
+  --kraft: #E8DCC7;     /* kraft claro */
+  --primary: #FF6F59;   /* coral do logo */
+  --primary-600: #E65C4C;
+  --accent: #2E43B6;    /* azul royal do fundo do logo */
+  --accent2: #F4D35E;   /* amarelo alegre do logo */
+  --accent3: #6FD3C1;   /* menta/verde chapéu (aprox) */
+  --text: #2F2B28;      /* leitura */
+  --muted: #7A7268;
+
+  /* Alphas */
+  --primary-20: color-mix(in srgb, var(--primary) 20%, transparent);
+  --accent-20: color-mix(in srgb, var(--accent) 20%, transparent);
+  --accent2-20: color-mix(in srgb, var(--accent2) 20%, transparent);
+  --accent3-20: color-mix(in srgb, var(--accent3) 20%, transparent);
+  --bg-80: color-mix(in srgb, var(--bg) 80%, transparent);
+  --surface-60: color-mix(in srgb, var(--surface) 60%, transparent);
+  --kraft-30: color-mix(in srgb, var(--kraft) 30%, transparent);
+  --kraft-40: color-mix(in srgb, var(--kraft) 40%, transparent);
+  --kraft-50: color-mix(in srgb, var(--kraft) 50%, transparent);
+  --kraft-60: color-mix(in srgb, var(--kraft) 60%, transparent);
+  --kraft-70: color-mix(in srgb, var(--kraft) 70%, transparent);
+  --text-70: color-mix(in srgb, var(--text) 70%, transparent);
+  --text-80: color-mix(in srgb, var(--text) 80%, transparent);
+  --text-90: color-mix(in srgb, var(--text) 90%, transparent);
+}
+
+/* Paleta 4: Candy Pop (rosa + azul céu) */
+.theme-candy-pop {
+  --bg: #FFF9F5;
+  --surface: #FFEFE6;
+  --kraft: #EAD9C3;
+  --primary: #FF7AB6;  /* pink candy */
+  --primary-600: #E36AA3;
+  --accent: #5CC8F2;   /* sky blue */
+  --accent2: #F7C948;  /* yellow pop */
+  --accent3: #6FD3C1;  /* mint */
+  --text: #2E2A27;
+  --muted: #7A7066;
+
+  --primary-20: color-mix(in srgb, var(--primary) 20%, transparent);
+  --accent-20: color-mix(in srgb, var(--accent) 20%, transparent);
+  --accent2-20: color-mix(in srgb, var(--accent2) 20%, transparent);
+  --accent3-20: color-mix(in srgb, var(--accent3) 20%, transparent);
+  --bg-80: color-mix(in srgb, var(--bg) 80%, transparent);
+  --surface-60: color-mix(in srgb, var(--surface) 60%, transparent);
+  --kraft-30: color-mix(in srgb, var(--kraft) 30%, transparent);
+  --kraft-40: color-mix(in srgb, var(--kraft) 40%, transparent);
+  --kraft-50: color-mix(in srgb, var(--kraft) 50%, transparent);
+  --kraft-60: color-mix(in srgb, var(--kraft) 60%, transparent);
+  --kraft-70: color-mix(in srgb, var(--kraft) 70%, transparent);
+  --text-70: color-mix(in srgb, var(--text) 70%, transparent);
+  --text-80: color-mix(in srgb, var(--text) 80%, transparent);
+  --text-90: color-mix(in srgb, var(--text) 90%, transparent);
+}
+
+/* Paleta 5: Sunset Pop (pêssego + lavanda) */
+.theme-sunset-pop {
+  --bg: #FFF7FB;
+  --surface: #FFEAF5;
+  --kraft: #E8D5C8;
+  --primary: #FF8FAB;  /* coral/pêssego rosa */
+  --primary-600: #F0748F;
+  --accent: #A78BFA;   /* lavanda viva */
+  --accent2: #F7B267;  /* sunset peach */
+  --accent3: #5CC8F2;  /* sky */
+  --text: #2F2B28;
+  --muted: #7A7268;
+
+  --primary-20: color-mix(in srgb, var(--primary) 20%, transparent);
+  --accent-20: color-mix(in srgb, var(--accent) 20%, transparent);
+  --accent2-20: color-mix(in srgb, var(--accent2) 20%, transparent);
+  --accent3-20: color-mix(in srgb, var(--accent3) 20%, transparent);
+  --bg-80: color-mix(in srgb, var(--bg) 80%, transparent);
+  --surface-60: color-mix(in srgb, var(--surface) 60%, transparent);
+  --kraft-30: color-mix(in srgb, var(--kraft) 30%, transparent);
+  --kraft-40: color-mix(in srgb, var(--kraft) 40%, transparent);
+  --kraft-50: color-mix(in srgb, var(--kraft) 50%, transparent);
+  --kraft-60: color-mix(in srgb, var(--kraft) 60%, transparent);
+  --kraft-70: color-mix(in srgb, var(--kraft) 70%, transparent);
+  --text-70: color-mix(in srgb, var(--text) 70%, transparent);
+  --text-80: color-mix(in srgb, var(--text) 80%, transparent);
+  --text-90: color-mix(in srgb, var(--text) 90%, transparent);
+}
+
+/* Paleta 6: Logo Pop (cores fiéis ao logo) */
+.theme-logo-pop {
+  /* Paleta baseada no arquivo do logo: azul royal, coral, amarelo, creme e verde chapéu */
+  --bg: #FFF8F2;        /* creme claro de fundo */
+  --surface: #FFF1E6;   /* creme mais sólido para cartões */
+  --kraft: #EBDACB;     /* tom papel/creme para bordas sutis */
+  --primary: #FF6B5C;   /* coral do contorno/tipo */
+  --primary-600: #E75B4E;
+  --accent: #2741B3;    /* azul royal de fundo do logo */
+  --accent2: #F4D35E;   /* amarelo da tagline/seahorse */
+  --accent3: #2FB36F;   /* verde do chapéu */
+  --text: #1F1B18;      /* leitura escura */
+  --muted: #7A7268;
+
+  /* Alphas */
+  --primary-20: color-mix(in srgb, var(--primary) 20%, transparent);
+  --accent-20: color-mix(in srgb, var(--accent) 20%, transparent);
+  --accent2-20: color-mix(in srgb, var(--accent2) 20%, transparent);
+  --accent3-20: color-mix(in srgb, var(--accent3) 20%, transparent);
+  --bg-80: color-mix(in srgb, var(--bg) 80%, transparent);
+  --surface-60: color-mix(in srgb, var(--surface) 60%, transparent);
+  --kraft-30: color-mix(in srgb, var(--kraft) 30%, transparent);
+  --kraft-40: color-mix(in srgb, var(--kraft) 40%, transparent);
+  --kraft-50: color-mix(in srgb, var(--kraft) 50%, transparent);
+  --kraft-60: color-mix(in srgb, var(--kraft) 60%, transparent);
+  --kraft-70: color-mix(in srgb, var(--kraft) 70%, transparent);
+  --text-70: color-mix(in srgb, var(--text) 70%, transparent);
+  --text-80: color-mix(in srgb, var(--text) 80%, transparent);
+  --text-90: color-mix(in srgb, var(--text) 90%, transparent);
+}
+
+/* Fundo fluido com orbes animadas (leve e natural) */
+.fx-orb { position: absolute; border-radius: 9999px; filter: blur(56px); opacity: 0.6; }
+.fx-layer { position: absolute; will-change: transform; }
+.fx-orb.mix { mix-blend: multiply; }
+.fx-animate-slow { animation: floatXY 24s ease-in-out infinite alternate; }
+.fx-animate-slower { animation: floatXY 32s ease-in-out infinite alternate; }
+
+@keyframes floatXY {
+  0% { transform: translate3d(0,0,0) scale(1); }
+  50% { transform: translate3d(22%, -16%, 0) scale(1.06); }
+  100% { transform: translate3d(-18%, 18%, 0) scale(0.98); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-animate-slow, .fx-animate-slower { animation: none; }
+}
+
+@layer base {
+  a { @apply text-primary underline-offset-2 hover:text-primary-600; }
+}
+
+@layer components {
+  .btn-accent { @apply bg-accent text-white hover:brightness-95; }
+  .chip { @apply inline-flex items-center gap-1 px-3 py-1 rounded-pill bg-accent2-20 text-text-80 text-sm; }
+}
+
+/* Título com gradiente entre primary e accent */
+.text-gradient {
+  background-image: linear-gradient(90deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-bg text-text antialiased; }
+  ::selection { background: var(--primary); color: white; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 px-5 py-3 rounded-pill font-medium transition shadow-soft; }
+  .btn-primary { @apply bg-primary text-white hover:bg-primary-600; }
+  .card { @apply bg-surface rounded-card shadow-soft border border-kraft-30; }
+  .chip { @apply inline-flex items-center gap-1 px-3 py-1 rounded-pill bg-kraft-40 text-text-80 text-sm; }
+}

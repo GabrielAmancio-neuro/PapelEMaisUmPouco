@@ -1,0 +1,61 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: public/uploads
+public_folder: /uploads
+collections:
+  - name: site
+    label: Conteúdo do Site
+    files:
+      - file: src/content/site.json
+        name: site
+        label: Textos e Seções
+        fields:
+          - { label: Nome do Site, name: siteName, widget: string, default: "Papel e Mais um Pouco" }
+          - label: Hero
+            name: hero
+            widget: object
+            fields:
+              - { label: Título, name: title, widget: string }
+              - { label: Subtítulo, name: subtitle, widget: text }
+              - label: Bullets
+                name: bullets
+                widget: list
+                field: { label: Item, name: item, widget: string }
+              - { label: Imagem (URL ou upload), name: image, widget: image, allow_multiple: false }
+              - { label: Rótulo CTA Secundário, name: secondaryCtaLabel, widget: string, default: "Ver kits disponíveis" }
+          - label: Kits
+            name: kits
+            widget: list
+            fields:
+              - { label: Título, name: title, widget: string }
+              - { label: Imagem, name: image, widget: image }
+              - { label: Badge, name: badge, widget: string, required: false }
+          - label: Destaques
+            name: highlights
+            widget: list
+            fields:
+              - { label: Título, name: title, widget: string }
+              - { label: Imagem, name: image, widget: image }
+              - { label: Badge, name: badge, widget: string, required: false }
+          - label: Depoimentos
+            name: testimonials
+            widget: list
+            fields:
+              - { label: Nome, name: name, widget: string }
+              - { label: Texto, name: text, widget: text }
+          - label: Instagram (imagens)
+            name: instagramImages
+            widget: list
+            field: { label: Imagem, name: image, widget: image }
+          - label: FAQ
+            name: faq
+            widget: list
+            fields:
+              - { label: Pergunta, name: q, widget: string }
+              - { label: Resposta, name: a, widget: text }
+          - label: Rodapé
+            name: footer
+            widget: object
+            fields:
+              - { label: Descrição, name: description, widget: text }
